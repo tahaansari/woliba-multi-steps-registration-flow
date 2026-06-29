@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap");
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: #DA6C74;
+  --color-primary-hover: #C95C64;
+  --color-secondary: #1E4D6B;
+  --color-border: #E5E7EB;
+  --color-error: #DC2626;
+  --color-success: #16A34A;
+}
+
+body {
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  background: #f8f8f8;
+  color: var(--color-secondary);
+  font-size: 14px;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container {
+  width: 100%;
+}
+
+.date-input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button,
+a {
+  /* cursor: pointer!important; */
+}
