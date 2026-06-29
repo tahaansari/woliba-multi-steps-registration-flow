@@ -1,6 +1,6 @@
 # Woliba Multi-Step Registration Flow
 
-A responsive multi-step registration application built with **React**, implementing the complete registration workflow based on the provided design and API integration.
+A responsive multi-step registration application built with **React**, implementing the complete registration workflow based on the provided design and API integration..
 
 ## Live Demo
 
